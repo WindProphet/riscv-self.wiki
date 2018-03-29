@@ -1,4 +1,3 @@
-# `RISC-V self` 项目介绍
 
 `RISC-V self` 项目是使用 `Chisel3` 语言实现的一个最简单的 [`RISC-V` 指令集](https://en.wikipedia.org/wiki/RISC-V) 控制模块的项目。
 
