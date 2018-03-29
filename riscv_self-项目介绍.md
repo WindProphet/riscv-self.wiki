@@ -1,15 +1,18 @@
 
-`RISC-V self` 项目是使用 `Chisel3` 语言实现的一个最简单的 [`RISC-V` 指令集](https://en.wikipedia.org/wiki/RISC-V) 控制模块的项目。
+`RISC-V self` 项目是使用
+[`Chisel3`](https://chisel.eecs.berkeley.edu/) 语言实现的一个最简单的
+[`RISC-V` 指令集](https://en.wikipedia.org/wiki/RISC-V) 控制模块的项目。
 
 项目包含了处理器中指令解析模块、指令执行模块，
 包括 `ALU` 、 指令跳转模块、 `Load` & `Store` 模块的实现。可以实现简单的指令运行测试并生成仿真波形。
 
 ## 项目说明目录
 
-- 项目代码组织结构
+- [代码运行准备工作](./项目代码组织结构#代码运行准备工作)
+- [项目代码组织结构](./项目代码组织结构#目录及组织结构)
 - `Chisel3` 语言基本使用方法
 - `RISC-V` 指令解析
-- 控制器指令路由
+- [控制器指令路由](./项目系统结构)
 - 指令执行模块解析
   - `ALU`
   - `Load` 与 `Store`
