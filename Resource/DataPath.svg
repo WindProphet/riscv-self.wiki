@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="790px" height="349px" viewBox="0 0 790 349" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.2 (51160) - http://www.bohemiancoding.com/sketch -->
+    <title>DataPath</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="637" y="38" width="132" height="246" rx="8"></rect>
+        <rect id="path-2" x="22" y="38" width="132" height="246" rx="8"></rect>
+        <rect id="path-3" x="199" y="38" width="393" height="246" rx="8"></rect>
+        <rect id="path-4" x="107" y="69" width="34" height="48"></rect>
+    </defs>
+    <g id="DataPath" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="writeback">
+            <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-1"></use>
+            <rect stroke="#979797" stroke-width="1" x="637.5" y="38.5" width="131" height="245" rx="8"></rect>
+        </g>
+        <g id="readinst">
+            <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-2"></use>
+            <rect stroke="#979797" stroke-width="1" x="22.5" y="38.5" width="131" height="245" rx="8"></rect>
+        </g>
+        <text id="jmpAddr" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#F5A623">
+            <tspan x="30.4995117" y="220">jmpAddr</tspan>
+        </text>
+        <g id="execute">
+            <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-3"></use>
+            <rect stroke="#979797" stroke-width="1" x="199.5" y="38.5" width="392" height="245" rx="8"></rect>
+        </g>
+        <text id="en" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#4A90E2">
+            <tspan x="212.071289" y="269">en</tspan>
+        </text>
+        <text id="en" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#4A90E2">
+            <tspan x="35.0712891" y="269">en</tspan>
+        </text>
+        <text id="en" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#4A90E2">
+            <tspan x="651.071289" y="269">en</tspan>
+        </text>
+        <text id="Read-Instuction" font-family="PingFangSC-Regular, PingFang SC" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="39.404" y="320">Read Instuction</tspan>
+        </text>
+        <text id="Execution" font-family="PingFangSC-Regular, PingFang SC" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="364.052" y="320">Execution</tspan>
+        </text>
+        <text id="WriteBack" font-family="PingFangSC-Regular, PingFang SC" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="670.089" y="320">WriteBack</tspan>
+        </text>
+        <text id="ready" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#417505">
+            <tspan x="98.4282227" y="269">ready</tspan>
+        </text>
+        <text id="ready" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#417505">
+            <tspan x="533.428223" y="269">ready</tspan>
+        </text>
+        <text id="ready" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#417505">
+            <tspan x="717.428223" y="269">ready</tspan>
+        </text>
+        <text id="isJmp" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#8B572A">
+            <tspan x="47.4282227" y="113">isJmp</tspan>
+        </text>
+        <g id="Rectangle">
+            <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-4"></use>
+            <rect stroke="#979797" stroke-width="1" x="107.5" y="69.5" width="33" height="47"></rect>
+        </g>
+        <text id="Reg" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="111.356934" y="97">Reg</tspan>
+        </text>
+        <text id="PC+4" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#9013FE">
+            <tspan x="50.1425781" y="82">PC+4</tspan>
+        </text>
+        <text id="PC" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#9013FE">
+            <tspan x="117.071289" y="177">PC</tspan>
+        </text>
+        <polygon id="Path-2" stroke="#979797" fill="#B8E986" points="60 132 60 190.703125 84.2460938 181.53125 84.2460938 143.733628"></polygon>
+        <path d="M47.5,109.5 L11.5,109.5" id="Line" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M30.5,216.5 L11.5,216.5" id="Line-2" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <g id="Group" transform="translate(32.000000, 76.000000)" stroke="#979797" stroke-linecap="square">
+            <path d="M40.5,61.5 L40.5,38.4791757" id="Line"></path>
+            <path d="M27.5,75.5 L1.5,75.5" id="Line-4"></path>
+            <path d="M1.5,75.5 L1.5,1.5" id="Line-5"></path>
+            <path d="M1.5,1.5 L13.5,1.5" id="Line-6"></path>
+            <path d="M55.5,1.5 L66.5,1.5" id="Line-7"></path>
+            <path d="M66.5,1.5 L66.5,84.5060239" id="Line-8"></path>
+            <path d="M52.5,84.5 L92.5,84.5" id="Line-9"></path>
+            <path d="M92.5,84.5 L92.5,40.5" id="Line-10"></path>
+            <path d="M27.5,97.5 L7.5,97.5" id="Line-2"></path>
+            <path d="M7.5,98.5 L7.5,133.5" id="Line-3"></path>
+        </g>
+    </g>
+</svg>
