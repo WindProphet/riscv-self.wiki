@@ -86,8 +86,8 @@
             <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-4"></use>
             <rect stroke="#979797" stroke-width="1" x="107.5" y="69.5" width="33" height="47"></rect>
         </g>
-        <text id="Reg" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
-            <tspan x="111.356934" y="97">Reg</tspan>
+        <text id="Mem" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="111.356934" y="97">Mem</tspan>
         </text>
         <g id="Rectangle">
             <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-5"></use>
