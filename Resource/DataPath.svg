@@ -8,8 +8,14 @@
         <rect id="path-2" x="22" y="38" width="132" height="246" rx="8"></rect>
         <rect id="path-3" x="199" y="38" width="393" height="246" rx="8"></rect>
         <rect id="path-4" x="107" y="69" width="34" height="48"></rect>
+        <rect id="path-5" x="686" y="80" width="34" height="48"></rect>
+        <rect id="path-6" x="263" y="69" width="43" height="74" rx="8"></rect>
+        <rect id="path-7" x="336" y="69" width="43" height="51" rx="8"></rect>
+        <rect id="path-8" x="301" y="159" width="228" height="86" rx="8"></rect>
+        <rect id="path-9" x="404" y="69" width="43" height="51" rx="8"></rect>
     </defs>
     <g id="DataPath" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M10.5,265.5 L780.814222,265.5" id="Line-23" stroke="#C6C6C6" stroke-width="2" stroke-linecap="square"></path>
         <g id="writeback">
             <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-1"></use>
             <rect stroke="#979797" stroke-width="1" x="637.5" y="38.5" width="131" height="245" rx="8"></rect>
@@ -25,6 +31,23 @@
             <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-3"></use>
             <rect stroke="#979797" stroke-width="1" x="199.5" y="38.5" width="392" height="245" rx="8"></rect>
         </g>
+        <text id="Reg" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="413.356934" y="59">Reg</tspan>
+        </text>
+        <path d="M528.5,199.5 L544.5,199.5" id="Line-22" stroke="#979797" stroke-linecap="square"></path>
+        <path d="M588.5,91.5 L686.5,91.5" id="Line-19" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M588.5,114.5 L686.5,114.5" id="Line-19" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M588.5,200.5 L622.514703,200.5" id="Line-19" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M588.5,225.5 L608.5,225.5" id="Line-19" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <text id="data" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#4A90E2">
+            <tspan x="551.142578" y="119">data</tspan>
+        </text>
+        <text id="ImmGen" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="332.213867" y="59">ImmGen</tspan>
+        </text>
+        <text id="inst" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#D0021B">
+            <tspan x="208.142578" y="84">inst</tspan>
+        </text>
         <text id="en" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#4A90E2">
             <tspan x="212.071289" y="269">en</tspan>
         </text>
@@ -55,6 +78,10 @@
         <text id="isJmp" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#8B572A">
             <tspan x="47.4282227" y="113">isJmp</tspan>
         </text>
+        <text id="isJmp" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#8B572A">
+            <tspan x="546.428223" y="204">isJmp</tspan>
+        </text>
+        <path d="M140.5,92.5 L403.5,92.5" id="Line-11" stroke="#4A4A4A" stroke-linecap="square"></path>
         <g id="Rectangle">
             <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-4"></use>
             <rect stroke="#979797" stroke-width="1" x="107.5" y="69.5" width="33" height="47"></rect>
@@ -62,11 +89,21 @@
         <text id="Reg" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
             <tspan x="111.356934" y="97">Reg</tspan>
         </text>
+        <g id="Rectangle">
+            <use fill="#D8D8D8" fill-rule="evenodd" xlink:href="#path-5"></use>
+            <rect stroke="#979797" stroke-width="1" x="686.5" y="80.5" width="33" height="47"></rect>
+        </g>
+        <text id="Reg" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="690.356934" y="108">Reg</tspan>
+        </text>
         <text id="PC+4" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#9013FE">
             <tspan x="50.1425781" y="82">PC+4</tspan>
         </text>
         <text id="PC" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#9013FE">
-            <tspan x="117.071289" y="177">PC</tspan>
+            <tspan x="127.071289" y="178">PC</tspan>
+        </text>
+        <text id="PC" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#9013FE">
+            <tspan x="209.071289" y="155">PC</tspan>
         </text>
         <polygon id="Path-2" stroke="#979797" fill="#B8E986" points="60 132 60 190.703125 84.2460938 181.53125 84.2460938 143.733628"></polygon>
         <path d="M47.5,109.5 L11.5,109.5" id="Line" stroke="#4A4A4A" stroke-linecap="square"></path>
@@ -83,5 +120,82 @@
             <path d="M27.5,97.5 L7.5,97.5" id="Line-2"></path>
             <path d="M7.5,98.5 L7.5,133.5" id="Line-3"></path>
         </g>
+        <g id="Rectangle-2">
+            <use fill="#9B9B9B" fill-rule="evenodd" xlink:href="#path-6"></use>
+            <rect stroke="#4A4A4A" stroke-width="1" x="263.5" y="69.5" width="42" height="73" rx="8"></rect>
+        </g>
+        <path d="M306.5,132.5 L321.5,132.5" id="Line-14" stroke="#979797" stroke-linecap="square"></path>
+        <path d="M321.5,132.5 L321.5,161.5" id="Line-15" stroke="#979797" stroke-linecap="square"></path>
+        <path d="M357.5,119.5 L357.5,176.5" id="Line-16" stroke="#979797" stroke-linecap="square"></path>
+        <g id="Rectangle-2">
+            <use fill="#9B9B9B" fill-rule="evenodd" xlink:href="#path-7"></use>
+            <rect stroke="#4A4A4A" stroke-width="1" x="336.5" y="69.5" width="42" height="50" rx="8"></rect>
+        </g>
+        <path d="M425.5,119.5 L425.5,159.5" id="Line-25" stroke="#979797" stroke-linecap="square"></path>
+        <text id="Parse" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="263.428223" y="59">Parse</tspan>
+        </text>
+        <path d="M125.5,160.5 L250.5,160.5" id="Line-12" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M250.5,160.5 L250.5,194.5" id="Line-17" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <polyline id="Path-3" stroke="#979797" points="549.477672 114.839743 512.361956 114.839743 512.361956 159.256556"></polyline>
+        <polyline id="Path-4" stroke="#979797" points="567.249797 92.3784259 496.377304 92.3784259 496.377304 159.290758"></polyline>
+        <path d="M250.5,194.5 L301.5,194.5" id="Line-18" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M305.5,111.5 L336.5,111.5" id="Line-13" stroke="#979797" stroke-linecap="square"></path>
+        <text id="sel" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#F5A623">
+            <tspan x="310.356934" y="137">sel</tspan>
+        </text>
+        <text id="immMode" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#7ED321">
+            <tspan x="289.499512" y="116">immMode</tspan>
+        </text>
+        <text id="jmpAddr" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#F5A623">
+            <tspan x="529.499512" y="229">jmpAddr</tspan>
+        </text>
+        <g id="Rectangle-3">
+            <use fill="#9B9B9B" fill-rule="evenodd" xlink:href="#path-8"></use>
+            <rect stroke="#4A4A4A" stroke-width="1" x="301.5" y="159.5" width="227" height="85" rx="8"></rect>
+        </g>
+        <g id="Group-2" transform="translate(306.000000, 162.000000)" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal">
+            <text id="LoadStore" fill="#000000">
+                <tspan x="0.0708007812" y="61">LoadStore</tspan>
+            </text>
+            <text id="JumpModule" fill="#000000">
+                <tspan x="0.356445312" y="45">JumpModule</tspan>
+            </text>
+            <text id="BranchCond" fill="#000000">
+                <tspan x="0.356445312" y="29">BranchCond</tspan>
+            </text>
+            <text id="ALU" fill="#000000">
+                <tspan x="0.356933594" y="13">ALU</tspan>
+            </text>
+            <text id="..." fill="#000000">
+                <tspan x="0.356933594" y="77">...</tspan>
+            </text>
+            <text id="rs1,-rs2,-(imm)">
+                <tspan x="96.284668" y="38" fill="#F5A623">rs1</tspan>
+                <tspan x="121.570801" y="38" fill="#000000">, </tspan>
+                <tspan x="138.428223" y="38" fill="#8B572A">rs2</tspan>
+                <tspan x="163.714355" y="38" fill="#000000">, </tspan>
+                <tspan x="180.571777" y="38" fill="#50E3C2">(imm)</tspan>
+            </text>
+        </g>
+        <text id="rd" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#417505">
+            <tspan x="568.071289" y="96">rd</tspan>
+        </text>
+        <path d="M608.5,225.5 L608.5,252.5" id="Line-20" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <path d="M622.5,200.5 L622.5,252.509614" id="Line-21" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <g id="Rectangle-2">
+            <use fill="#9B9B9B" fill-rule="evenodd" xlink:href="#path-9"></use>
+            <rect stroke="#4A4A4A" stroke-width="1" x="404.5" y="69.5" width="42" height="50" rx="8"></rect>
+        </g>
+        <text id="rs1" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#F5A623">
+            <tspan x="412.356934" y="88">rs1</tspan>
+        </text>
+        <text id="rs2" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#8B572A">
+            <tspan x="412.356934" y="108">rs2</tspan>
+        </text>
+        <path d="M469.5,159.5 L469.5,32.5" id="Line-24" stroke="#4A4A4A" stroke-linecap="square"></path>
+        <text id="Memory" font-family="Menlo-Regular, Menlo" font-size="14" font-weight="normal" fill="#000000">
+            <tspan x="443.213867" y="28">Memory</tspan>
+        </text>
     </g>
 </svg>
